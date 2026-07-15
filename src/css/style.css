@@ -1,0 +1,31 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    padding: 20px;
+}
+.flashcards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+
+    div {
+        border: 1px solid palevioletred;
+        border-radius: 12px;
+        background-color: lightpink;
+        aspect-ratio: 2/1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 20px;
+        cursor: pointer;
+        font-size: 20px;
+    }
+    .selected {
+         background-color: #C5B3D3;
+         border: 1px solid #9FA1FF;
+     }
+}
